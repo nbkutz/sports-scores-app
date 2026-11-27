@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Scoreboard frame -->
+  <rect x="64" y="96" width="384" height="320" rx="32" fill="#0b1120" stroke="#334155" stroke-width="10"/>
+  <!-- Top live/accent bar -->
+  <rect x="96" y="128" width="120" height="24" rx="12" fill="#dc2626"/>
+  <circle cx="116" cy="140" r="6" fill="#ffffff"/>
+  <rect x="132" y="135" width="66" height="10" rx="5" fill="#ffffff" opacity="0.9"/>
+  <!-- Favorite star badge -->
+  <path d="M392 118l7.4 15 16.6 2.4-12 11.7 2.8 16.5L392 155.8l-14.8 7.8 2.8-16.5-12-11.7 16.6-2.4z" fill="url(#gold)"/>
+  <!-- Divider -->
+  <line x1="96" y1="184" x2="416" y2="184" stroke="#1e293b" stroke-width="4"/>
+  <!-- Away score row -->
+  <rect x="96" y="212" width="144" height="32" rx="8" fill="#334155"/>
+  <rect x="316" y="204" width="100" height="48" rx="12" fill="#1e293b"/>
+  <text x="366" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="34" font-weight="800" fill="#f8fafc">24</text>
+  <!-- Home score row -->
+  <rect x="96" y="292" width="176" height="32" rx="8" fill="#475569"/>
+  <rect x="316" y="284" width="100" height="48" rx="12" fill="#2563eb"/>
+  <text x="366" y="320" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="34" font-weight="800" fill="#ffffff">27</text>
+  <!-- Period dots -->
+  <rect x="96" y="362" width="70" height="14" rx="7" fill="#334155"/>
+  <rect x="180" y="362" width="70" height="14" rx="7" fill="#334155"/>
+  <rect x="264" y="362" width="70" height="14" rx="7" fill="#334155"/>
+  <rect x="348" y="362" width="68" height="14" rx="7" fill="#fbbf24"/>
+</svg>
